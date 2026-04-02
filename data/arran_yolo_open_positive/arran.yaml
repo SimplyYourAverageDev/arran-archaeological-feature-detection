@@ -1,0 +1,8 @@
+# ARRAN archaeological site detection benchmark
+path: /workspace/resume_bundle/data/arran_yolo_open_positive
+train: images/train
+val: images/val
+names:
+  0: round_house
+  1: small_cairn
+  2: shieling_hut
