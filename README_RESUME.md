@@ -3,13 +3,13 @@
 This file is the short handoff note for the cleaned repository.
 
 For the public-facing documentation, read:
-- [`README.md`](/workspace/resume_bundle/README.md)
-- [`RESEARCH_REPORT.md`](/workspace/resume_bundle/RESEARCH_REPORT.md)
-- [`REPRODUCIBILITY.md`](/workspace/resume_bundle/REPRODUCIBILITY.md)
+- [`README.md`](README.md)
+- [`RESEARCH_REPORT.md`](RESEARCH_REPORT.md)
+- [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)
 
 ## Best Kept Artifact
 
-- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 - reference validation:
   - `mAP50 = 0.6246`
   - `mAP50-95 = 0.4473`
@@ -22,11 +22,11 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True uv run --python .venv/bin/pytho
 
 ## Kept Files
 
-- [`code/train.py`](/workspace/resume_bundle/code/train.py)
-- [`code/convert.py`](/workspace/resume_bundle/code/convert.py)
-- [`code/demo.py`](/workspace/resume_bundle/code/demo.py)
-- [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
-- [`runs/best_yolo26l_open_positive`](/workspace/resume_bundle/runs/best_yolo26l_open_positive)
+- [`code/train.py`](code/train.py)
+- [`code/convert.py`](code/convert.py)
+- [`code/demo.py`](code/demo.py)
+- [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
+- [`runs/best_yolo26l_open_positive`](runs/best_yolo26l_open_positive)
 
 ## Why The Bundle Was Cleaned
 

@@ -57,14 +57,14 @@ Why:
 - it consistently supported stronger results than the simpler alternatives tested earlier
 
 The cleaned dataset is located at:
-- [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
+- [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
 
 ## 4. Methodology
 
 ## 4.1 Base training framework
 
 The mainline workflow used Ultralytics YOLO26 through:
-- [`code/train.py`](/workspace/resume_bundle/code/train.py)
+- [`code/train.py`](code/train.py)
 
 The project deliberately used pretrained weights and a restrained fine-tuning strategy suited to a small dataset:
 - pretrained checkpoint initialization
@@ -125,10 +125,10 @@ The key experiments are summarized below.
 ## 5.2 Best YOLO26l run
 
 Canonical best run:
-- [`runs/best_yolo26l_open_positive`](/workspace/resume_bundle/runs/best_yolo26l_open_positive)
+- [`runs/best_yolo26l_open_positive`](runs/best_yolo26l_open_positive)
 
 Reference checkpoint:
-- [`best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- [`best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 
 Reference direct validation:
 - `mAP50 = 0.6246`

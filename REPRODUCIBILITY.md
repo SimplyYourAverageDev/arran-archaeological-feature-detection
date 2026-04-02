@@ -21,16 +21,16 @@ uv pip install --python .venv/bin/python ultralytics pandas pyyaml scikit-learn 
 ## 2. Main Files
 
 Core files kept in the cleaned repository:
-- [`code/convert.py`](/workspace/resume_bundle/code/convert.py)
-- [`code/train.py`](/workspace/resume_bundle/code/train.py)
-- [`code/demo.py`](/workspace/resume_bundle/code/demo.py)
-- [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
-- [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- [`code/convert.py`](code/convert.py)
+- [`code/train.py`](code/train.py)
+- [`code/demo.py`](code/demo.py)
+- [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
+- [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 
 ## 3. Dataset
 
 Current working dataset:
-- path: [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
+- path: [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
 
 Classes:
 - `round_house`
@@ -68,10 +68,10 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True uv run --python .venv/bin/pytho
 ## 5. Best Checkpoint
 
 Canonical best checkpoint:
-- [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 
 Associated run directory:
-- [`runs/best_yolo26l_open_positive`](/workspace/resume_bundle/runs/best_yolo26l_open_positive)
+- [`runs/best_yolo26l_open_positive`](runs/best_yolo26l_open_positive)
 
 ## 6. Best Metrics
 

@@ -7,7 +7,7 @@ Date cleaned: 2026-04-02
 The best overall model in this project is still `YOLO26l` on the `Open Positive` visualization.
 
 Best reference result:
-- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 - `mAP50 = 0.6246`
 - `mAP50-95 = 0.4473`
 
@@ -175,10 +175,10 @@ The evidence from this project says:
 ## Cleaned Project Layout
 
 Supported files:
-- [`code/convert.py`](/workspace/resume_bundle/code/convert.py)
-- [`code/train.py`](/workspace/resume_bundle/code/train.py)
-- [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
-- [`runs/best_yolo26l_open_positive`](/workspace/resume_bundle/runs/best_yolo26l_open_positive)
+- [`code/convert.py`](code/convert.py)
+- [`code/train.py`](code/train.py)
+- [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
+- [`runs/best_yolo26l_open_positive`](runs/best_yolo26l_open_positive)
 
 Removed:
 - RF-DETR helper scripts and outputs
@@ -196,4 +196,4 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True uv run --python .venv/bin/pytho
 ```
 
 If you want the best checkpoint directly:
-- [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)

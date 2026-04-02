@@ -20,7 +20,7 @@ Best practical model:
 - model: `YOLO26l`
 - visualization: `Open Positive`
 - image size: `1280`
-- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](/workspace/resume_bundle/runs/best_yolo26l_open_positive/weights/best.pt)
+- checkpoint: [`runs/best_yolo26l_open_positive/weights/best.pt`](runs/best_yolo26l_open_positive/weights/best.pt)
 
 Reference validation performance:
 - `mAP50 = 0.6246`
@@ -59,19 +59,19 @@ None of those paths beat the final `YOLO26l` setup on the current dataset.
 
 ## Repository Layout
 
-- [`code/train.py`](/workspace/resume_bundle/code/train.py)
+- [`code/train.py`](code/train.py)
   - main training entrypoint
-- [`code/convert.py`](/workspace/resume_bundle/code/convert.py)
+- [`code/convert.py`](code/convert.py)
   - converts ARRAN CSV annotations to YOLO format
-- [`code/demo.py`](/workspace/resume_bundle/code/demo.py)
+- [`code/demo.py`](code/demo.py)
   - Gradio demo for comparing predictions vs ground truth
-- [`data/arran_yolo_open_positive/arran.yaml`](/workspace/resume_bundle/data/arran_yolo_open_positive/arran.yaml)
+- [`data/arran_yolo_open_positive/arran.yaml`](data/arran_yolo_open_positive/arran.yaml)
   - cleaned training dataset
-- [`runs/best_yolo26l_open_positive`](/workspace/resume_bundle/runs/best_yolo26l_open_positive)
+- [`runs/best_yolo26l_open_positive`](runs/best_yolo26l_open_positive)
   - canonical best run artifacts
-- [`RESEARCH_REPORT.md`](/workspace/resume_bundle/RESEARCH_REPORT.md)
+- [`RESEARCH_REPORT.md`](RESEARCH_REPORT.md)
   - detailed study writeup
-- [`REPRODUCIBILITY.md`](/workspace/resume_bundle/REPRODUCIBILITY.md)
+- [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)
   - environment, commands, and artifact references
 
 ## Quick Start
@@ -123,6 +123,6 @@ The strongest evidence from the experiments is:
 
 ## Read More
 
-- detailed methodology and experiment ranking: [`RESEARCH_REPORT.md`](/workspace/resume_bundle/RESEARCH_REPORT.md)
-- exact commands and artifact references: [`REPRODUCIBILITY.md`](/workspace/resume_bundle/REPRODUCIBILITY.md)
-- compact handoff note: [`README_RESUME.md`](/workspace/resume_bundle/README_RESUME.md)
+- detailed methodology and experiment ranking: [`RESEARCH_REPORT.md`](RESEARCH_REPORT.md)
+- exact commands and artifact references: [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)
+- compact handoff note: [`README_RESUME.md`](README_RESUME.md)
